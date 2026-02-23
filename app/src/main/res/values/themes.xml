@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.PlappyMedina" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/morocco_red</item>
+        <item name="colorSecondary">@color/morocco_green</item>
+        <item name="android:statusBarColor">@color/morocco_red</item>
+        <item name="android:navigationBarColor">@color/morocco_green</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+</resources>
